@@ -1,0 +1,64 @@
+{
+  "calibration": {
+    "samples": 40,
+    "flagged_rows_1_based": [
+      5,
+      12,
+      13,
+      15
+    ],
+    "conditional_cv_points": 34,
+    "metrics": {
+      "Linear": {
+        "mae_N": 10.503913656511811,
+        "rmse_N": 12.941034291847842,
+        "interior_cv_rmse_N": 12.946932620496677
+      },
+      "Quadratic": {
+        "mae_N": 5.070801800509872,
+        "rmse_N": 6.441715096055265,
+        "interior_cv_rmse_N": 7.049232723358427
+      },
+      "Monotone": {
+        "mae_N": 3.5396883697219517,
+        "rmse_N": 4.618966029727223,
+        "interior_cv_rmse_N": 7.536350830794435
+      }
+    }
+  },
+  "motion": {
+    "intervals": 16000,
+    "path_length_m": 9.8031661202558,
+    "duration_s": 5.3302154160822575,
+    "lower_bound_s": 5.329874901618689,
+    "peak_speed_m_s": 3.0,
+    "final_speed_m_s": 0.0,
+    "peak_abs_tangential_m_s2": 2.000000000000706,
+    "normal_upper_bound_m_s2": 3.0000000000000004
+  },
+  "linkage": {
+    "sectors_deg": [
+      [
+        -28.299082988881416,
+        50.210445309265474
+      ],
+      [
+        -146.23602031763218,
+        -67.72649201948528
+      ]
+    ],
+    "stroke_duration_s": 3.701688483638681,
+    "torque_at_zero_angle_Nm": 0.13198850371796128,
+    "comparison_times_s": [
+      0.3701688483638681,
+      0.9254221209096702,
+      1.6657598176374064,
+      2.2210130901832086,
+      2.776266362729011,
+      3.331519635274813,
+      3.6276547139659074
+    ],
+    "max_torque_disagreement_Nm": 2.983532973455105e-08,
+    "finite_peak_on_open_stroke": false
+  }
+}
